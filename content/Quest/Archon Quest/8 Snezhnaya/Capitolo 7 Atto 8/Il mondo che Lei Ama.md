@@ -3,4 +3,4 @@ Ci si riposa e il giorno dopo appare Lena, la bambina orfana. Si porta al Palazz
 
 ![[Pasted image 20261218031721.png]]
 
-In sintonia con le Gnosi, i ricordi sono riapparsi tutti, e dentro il sigillo al Palazzo si trova parte della coscienza di Anastasya.
+In sintonia con le Gnosi, i ricordi sono riapparsi tutti, e dentro il sigillo al Palazzo si trova parte della coscienza di Anastasya. Una volta risvegliata, uso' i ricordi che aveva memorizzato per recuperare la memoria. In piu' e' diventata Discendente.
