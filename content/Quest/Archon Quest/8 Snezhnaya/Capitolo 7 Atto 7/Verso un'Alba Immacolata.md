@@ -5,4 +5,7 @@ Si riposa e il giorno dopo c'e' molto trambusto in piazza. Vediamo Ineffa portar
 
 ![[Pasted image 20261218022535.png]]
 
-Anastasya vuole morire se necessario per poi dare le 6 Gnosi a Morax, come ultimo contratto da loro stipulato. Anastasya vuole fare una petizione se lasciarla sacrificare lei oppure no. Rimangono 3 giorni. La votazione si fa, 51% vota di si. 
+Anastasya vuole morire se necessario per poi dare le 6 Gnosi a Morax, come ultimo contratto da loro stipulato. Anastasya vuole fare una petizione se lasciarla sacrificare lei oppure no. Rimangono 3 giorni. La votazione si fa, 51% vota di si. L'ultimo giorno, addirittura Vesna e Danica provano a combattere contro di lei per non lasciarla andare, inutilmente. FIlmato di Anastasya che va sulle ali del drago gigante e si sacrifica con le Gnosi. 
+
+
+Grazie a lei, riusciamo ad ottenere davvero piu' tempo.
